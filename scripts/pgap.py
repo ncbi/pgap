@@ -1187,7 +1187,7 @@ class Setup:
             print(exc)
             print(f"Failed to update {cur_file}, ignoring")
             print(f"Something has gone wrong, please manually download: {url}")
-            sys.exit()
+            return
 
     def write_version(self):
         filename = self.install_dir + "/VERSION"
