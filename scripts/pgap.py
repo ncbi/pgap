@@ -1181,13 +1181,13 @@ class Setup:
                     f.write(new_pgap)
                 print("updated successfully.")
                 print("Please restart update.")
-                sys.exit()
+                sys.exit(1)
                 
         except Exception as exc:
             print(exc)
             print(f"Failed to update {cur_file}, ignoring")
             print(f"Something has gone wrong, please manually download: {url}")
-            return
+            sys.exit(1)
 
     def write_version(self):
         filename = self.install_dir + "/VERSION"
