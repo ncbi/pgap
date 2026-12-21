@@ -26,9 +26,6 @@ associated with the genome assembly prior to starting the annotation, using the
 
 Get started by watching this [webinar](https://www.youtube.com/watch?v=pNn_-_46lpI)!
 
-| Need to assemble the genome too? Use [RAPT](https://github.com/ncbi/rapt) for producing an annotated genome starting from short reads|
-| --- |
-
 ## Instructions
 
 To run the PGAP pipeline you will need Linux, or some compatible container technology, CWL (Common
